@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - EGit</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/enterpriseGit.styles.css" asp-append-version="true" />
+</head>
+<body>
+<header>
+<nav>
+<div><a href="/Home">Home</a></div>
+<div><a href="/Home/About">About</a></div>
+<div><a href="/Home/Explore">Explore</a></div>
+</nav>
+<hr>
+</header>
+<main>
+    @RenderBody()
+</main>
+</body>
